@@ -81,8 +81,8 @@ android {
         applicationId "com.esms.scriptlab"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 27
-        versionName "2.1.0"
+        versionCode 29
+        versionName "2.1.1"
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_11
