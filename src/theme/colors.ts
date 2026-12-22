@@ -1,0 +1,16 @@
+export const colors = {
+  navy: '#020B3D',
+  navyDark: '#010826',
+  navyMid: '#06185F',
+  primary: '#0A4FD6',
+  primaryDark: '#0036A8',
+  primaryLight: '#2F7BFF',
+  accent: '#1E90FF',
+  title: '#0B1F4D',
+  text: '#3F4B6B',
+  placeholder: '#8A94AD',
+  inputBg: '#EBF0FA',
+  border: '#C9D6F2',
+  white: '#FFFFFF',
+  pageBg: '#EAF3FF',
+};
